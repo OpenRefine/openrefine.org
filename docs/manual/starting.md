@@ -32,7 +32,7 @@ From these sources, you can load any of the following file formats:
 * JSON
 * XML
 * OpenDocument spreadsheet (ODS)
-* Excel spreadsheet (XLS or XLSX)
+* Excel spreadsheet (XLS or XLSX). OpenRefine cannot import files saved as **Strict Open XML Spreadsheet**. In Excel, save a copy as **Excel Workbook** and import the copy. Both formats use the `.xlsx` extension.
 * PC-Axis (PX)
 * MARC
 * RDF data (JSON-LD, N3, N-Triples, Turtle, RDF/XML)
