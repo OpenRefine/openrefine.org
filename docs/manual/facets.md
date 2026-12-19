@@ -227,6 +227,26 @@ A <span class="menuItems">Duplicates facet</span> will return only rows that hav
 facetCount(value, 'value', '[Column]') > 1
 ```
 
+For example, a food bank might receive several items in one delivery. The
+delivery ID can repeat, but each line ID should appear only once.
+
+| Delivery | Line ID | Item | Quantity |
+| -------- | ------- | ---- | -------- |
+| D10 | L01 | Rice | 5 |
+| D10 | L02 | Beans | 3 |
+| D11 | L03 | Rice | 2 |
+| D11 | L03 | Rice | 2 |
+
+1. Create a Duplicates facet on **Delivery** and select `true`. All four rows
+   match because each delivery ID appears twice. The two D10 rows represent
+   different items and both belong in the list.
+2. Remove the facet, then create a Duplicates facet on **Line ID** and select
+   `true`. Only the two L03 rows match. The facet includes both occurrences,
+   including the first one.
+3. Compare those rows with the original delivery note before removing
+   anything. If L03 was entered twice, counting both rows gives a rice total
+   of 9 units instead of 7.
+
 Duplicates facets are case-sensitive and you may wish to filter out things like leading and trailing whitespace or other hard-to-see issues. You can modify the facet expression, for example, with:
 
 ```grel
