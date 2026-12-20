@@ -37,7 +37,7 @@ Your data may come from an HTML-formatted source that expresses some characters 
 
 ### Replace smart quotes with ASCII {#replace-smart-quotes-with-ascii}
 
-Smart quotes (or curly quotes) recognize whether they come at the beginning or end of a string, and will generate an “open” quote (“) and a “close” quote (”). These characters are not ASCII-compliant (though they are UTF8-compliant) so you can use this tranform to replace them with a straight double quote character (") instead. 
+Smart quotes (or curly quotes) recognize whether they come at the beginning or end of a string, and will generate an “open” quote (“) and a “close” quote (”). These characters are not ASCII-compliant (though they are UTF8-compliant) so you can use this transform to replace them with a straight double quote character (") instead. 
 
 ### Case transforms {#case-transforms}
 

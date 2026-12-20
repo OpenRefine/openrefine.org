@@ -209,7 +209,7 @@ class MyCellRenderer {
     cell, // the deserialized JSON representation of the cell
     cellUI // the parent CellUI object which called this renderer
   ) {
-     // this renderer has the opportunity to return a DOM element represeting the cell, as follows:
+     // this renderer has the opportunity to return a DOM element representing the cell, as follows:
      return $('<span>rendered cell</span>');
      // or it may not return anything, in which case the next cell renderer will be executed
   }

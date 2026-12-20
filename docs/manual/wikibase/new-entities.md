@@ -80,7 +80,7 @@ created. Sometimes multiple rows refer to the same item. OpenRefine
 makes it possible to mark all the corresponding cells as the *same* new
 item. Two conditions have to be met:
 - the reconciled cells must be in the same column (it is not possible
-  to mark two cells in different colums as the same new item);
+  to mark two cells in different columns as the same new item);
 - the cells must contain the same initial text value.
 
 If these two conditions are met, then isolate these cells with facets

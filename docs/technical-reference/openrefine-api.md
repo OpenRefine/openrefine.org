@@ -115,7 +115,7 @@ Recovers the models for the specific project. This includes  columns, records, o
 
 > **Command:** _POST /command/core/set-project-metadata_
 
-Use this command to rename a proejct or change project metadata as described in [Project management](../manual/starting#project-management).
+Use this command to rename a project or change project metadata as described in [Project management](../manual/starting#project-management).
 
 In the form data
 

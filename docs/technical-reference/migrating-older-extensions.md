@@ -71,7 +71,7 @@ The migration was made between 3.1-beta and 3.1, with this commit: https://githu
 
 ### How to migrate an extension {#how-to-migrate-an-extension-1}
 
-You will need to update your translation files, merging nested objets in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
+You will need to update your translation files, merging nested objects in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
 
 ```python
     import json

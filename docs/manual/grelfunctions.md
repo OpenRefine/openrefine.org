@@ -99,7 +99,7 @@ Returns string s converted to all uppercase characters.
 
 Returns string s converted into titlecase: a capital letter starting each word, and the rest of the letters lowercase. For example, `"Once upon a midnight DREARY".toTitlecase()` returns the string “Once Upon A Midnight Dreary”.
 
-Optionally, a string of delimiter characters used to separate words. The first character and the first non-delimiter character after a delimiter will be captialized. For example, `"jean-michel jarre".toTitlecase(" -")` returns "Jean-Michel Jarre".
+Optionally, a string of delimiter characters used to separate words. The first character and the first non-delimiter character after a delimiter will be capitalized. For example, `"jean-michel jarre".toTitlecase(" -")` returns "Jean-Michel Jarre".
 
 #### Trimming {#trimming}
 
@@ -287,7 +287,7 @@ Returns a phonetic encoding of a string, based on an available phonetic algorith
 
 Returns s reinterpreted through the given character encoders. You must supply one of the [supported encodings](http://java.sun.com/j2se/1.5.0/docs/guide/intl/encoding.doc.html) for each of the original source and the target output. Note that quotes are required around your character encoder.
 
-When an OpenRefine project is started, data is imported and interpreted. A specific character encoding is identified or manually selected at that time (such as UTF-8). You can reinterpret a column into another specificed encoding using this function. This function may not fix your data; it may be better to use this in conjunction with new projects to test the interpretation, and pre-format your data as needed.
+When an OpenRefine project is started, data is imported and interpreted. A specific character encoding is identified or manually selected at that time (such as UTF-8). You can reinterpret a column into another specified encoding using this function. This function may not fix your data; it may be better to use this in conjunction with new projects to test the interpretation, and pre-format your data as needed.
 
 ###### fingerprint(s) {#fingerprint}
 
@@ -556,7 +556,7 @@ OpenRefine supports the following values for timeUnit:
 | hours, hour, h | Hour | Number | value.datePart("hours") → 5 |
 | minutes, minute, min | Minute | Number | value.datePart("minutes") → 30 |
 | seconds, sec, s | Seconds | Number | value.datePart("seconds") → 04 |
-| milliseconds, ms, S | Millseconds | Number | value.datePart("milliseconds") → 789 |
+| milliseconds, ms, S | Milliseconds | Number | value.datePart("milliseconds") → 789 |
 | nanos, nano, n | Nanoseconds | Number | value.datePart("n") → 789000 |
 | time | Milliseconds between input and the [Unix Epoch](https://en.wikipedia.org/wiki/Unix_time) | Number | value.datePart("time") → 1394775004000 |
 
