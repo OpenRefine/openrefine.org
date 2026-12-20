@@ -16,7 +16,16 @@ Each piece of information (each cell) in OpenRefine is assigned a data type. Som
 
 You can see data types in action when you preview a new project: check the box next to <span class="fieldLabels">Attempt to parse cell text into numbers</span>, and cells will be converted to the “number” data type based on their contents. You’ll see numbers change from black text to green if they are recognized.
 
-Before enabling this option, check whether digit-only values represent quantities or identifiers. In this [three-record CSV](https://spreadsheettoapp.ai/examples/csv-identifier-check.csv), the identifiers `001`, `1` and `010` refer to three different sites. With number parsing turned on, the preview shows `1`, `1` and `10` as numbers. With it turned off, the original three strings are preserved. Leave this option unchecked when leading zeros are significant, and convert only the cells that represent quantities [after import](cellediting#data-type-transforms).
+If your data contains identifiers with significant leading zeros, leave <span class="fieldLabels">Attempt to parse cell text into numbers</span> unchecked. To see what changes, copy the example below or [download it as a CSV file](https://spreadsheettoapp.ai/examples/csv-identifier-check.csv) and import it into OpenRefine.
+
+```csv
+ExternalID,Site,Status
+001,North workshop,Open
+1,East branch,Open
+010,West depot,Closed
+```
+
+With the option unchecked, the import preview shows `001`, `1`, and `010` as text. With the option checked, it shows `1`, `1`, and `10` as numbers.
 
 The data type will determine what you can do with the value. For example, if you want to add two values together, they must both be recognized as the number type. 
 
