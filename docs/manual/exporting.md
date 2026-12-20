@@ -107,7 +107,6 @@ You could also simply output a plain-text document inserting data from your proj
 
 You can use the shorthand `${ColumnName}` (no need for quotes) to insert column values directly. You cannot use this inside an expression, because of the closing curly brace.
 
-The <span class="fieldLabels">Row separator</span> goes between rendered rows in both rows mode and records mode, including rows within the same record. For example, with `|` as the separator and two records whose rows render as `A`, `B` and `C`, `D`, the result is `A|B|C|D`.
 
 Once you have created your template, you may wish to save the text you produced in each field, in order to reuse it in the future. Once you click <span class="buttonLabels">Export</span> OpenRefine will output a simple `.txt` file, and your template will be discarded.
 
