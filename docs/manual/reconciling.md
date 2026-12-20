@@ -39,7 +39,7 @@ In addition to the reconciliation services mentioned above, you may also choose 
 
 Of particular note is [reconcile-csv](http://okfnlabs.org/reconcile-csv/) which allows you to build a reconciliation service from a simple CSV file.  Thus if you wanted to reconcile one OpenRefine project against another, you'd simply need to export the target project as a CSV, point `reconcile-csv` at it and you're good to go.  A somewhat newer port of this project written in Python can be found at [csv-reconcile](https://github.com/gitonthescene/csv-reconcile) which is more configurable and defaults to parsing tab separated files for convenience.
 
-Similiarly, you may choose to export some SPARQL output to a TSV to limit the scope of values you're reconciling against and/or for better peformance.
+Similarly, you may choose to export some SPARQL output to a TSV to limit the scope of values you're reconciling against and/or for better performance.
 
 ## Getting started {#getting-started}
 

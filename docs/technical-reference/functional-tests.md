@@ -46,7 +46,7 @@ If this is the first time you use Cypress, it is recommended for you to get fami
 
 ### 1. Install Cypress {#1-install-cypress}
 
-- [Intalling Cypress](https://docs.cypress.io/app/get-started/install-cypress)
+- [Installing Cypress](https://docs.cypress.io/app/get-started/install-cypress)
 
 You will need:
 
@@ -188,7 +188,7 @@ Available variables are
 - DISABLE_PROJECT_CLEANUP, If set to 1, projects will not be deleted after each run. Default to 0 to keep the OpenRefine instance clean
 
 
-Cypress contains [exaustive documentation](https://docs.cypress.io/guides/guides/environment-variables.html#Setting) about configuration, but here are two simple ways to configure the execution of the tests:
+Cypress contains [exhaustive documentation](https://docs.cypress.io/guides/guides/environment-variables.html#Setting) about configuration, but here are two simple ways to configure the execution of the tests:
 
 #### Overriding with a cypress.env.json file {#overriding-with-a-cypressenvjson-file}
 

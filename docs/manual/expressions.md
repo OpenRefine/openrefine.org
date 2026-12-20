@@ -71,7 +71,7 @@ There are also tabs for:
 
 Starring formulas you’ve used in the past can be helpful for repetitive tasks you’re performing in batches. 
 
-You can also choose how formula errors are handled: replicate the original cell value, output an error message into the cell, or ouput a blank cell.
+You can also choose how formula errors are handled: replicate the original cell value, output an error message into the cell, or output a blank cell.
 
 ## Regular expressions {#regular-expressions}
 
