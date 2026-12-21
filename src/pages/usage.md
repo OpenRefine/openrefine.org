@@ -7,7 +7,7 @@ hide_table_of_contents: false
 
 OpenRefine is a free, open source power tool for working with messy data and improving it: cleaning it, transforming it from one format into another, and extending it with web services and external data. Requiring no knowledge of a programming or query language, it lets users find and fix inconsistencies interactively, match their data to external databases, pull additional data from these, and perform many other useful operations. The resulting workflows can be extracted and applied to other datasets.
 
-**OpenRefine is downloaded on average 20,000 times per month** and received about 1,200 academic citations per year.
+**OpenRefine is downloaded on average 22,000 times per month** and received about 1,200 academic citations per year.
 
 ## Our Users Community
 
@@ -33,7 +33,7 @@ xychart-beta horizontal
 ```
 
 ## Academic Citations 
-OpenRefine is used by many academics in their research and cited in their publications. OpenRefine is also available on Zenodo with the [DOI-10.5281](https://zenodo.org/records/18868465) if you intend to cite it. The table below track the number of citation per year based by searching the following terms on Google Scholar:
+OpenRefine is used by many academics in their research and cited in their publications. OpenRefine is also available on Zenodo with the [DOI-10.5281](https://zenodo.org/records/18868465) if you intend to cite it. The chart below tracks the number of citations per year, based on searching the following terms on Google Scholar:
 * [Google Refine](https://scholar.google.ca/scholar?hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023&q=%22Google+Refine%22+-openrefine&btnG=)
 * [Open Refine](https://scholar.google.ca/scholar?hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023&q=%22Open+Refine%22+-openrefine&btnG=)
 * [OpenRefine](https://scholar.google.ca/scholar?hl=en&as_sdt=0%2C5&as_ylo=2023&as_yhi=2023&q=%22OpenRefine%22&btnG=)
@@ -42,30 +42,30 @@ OpenRefine is used by many academics in their research and cited in their public
 ```mermaid
 %%{init: {'theme':'forest'}}%%
 xychart-beta
-    title "Number of academic citations of OpenRefine per years"
+    title "Number of academic citations of OpenRefine per year"
     x-axis [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026*]
     y-axis "Count of citation" 0 --> 1200
-    bar [4, 67, 162, 251, 356, 424, 477, 502, 584, 571, 586, 727, 861, 893, 975, 1155, 511]
+    bar [4, 67, 162, 251, 356, 424, 477, 502, 584, 571, 586, 727, 861, 893, 975, 1155, 1126]
 ```
 
-(*) 2026 data are up to July 16, 2026.
+(*) 2026 data are up to December 18, 2026.
 
 ## Forum Statistics 
 
 In November 2022, we moved from email lists hosted by Google Groups to a Discourse forum. 
 
-As of July 16, 2026, over the last 12 months:
-* 70 new users signed up[^1] on our forum for a total of 905 users[^2].
-* 183 topics[^3] were created for a total of 675 messages[^4].
+As of December 18, 2026, over the last 12 months:
+* 70 new users made their first post[^1] on our forum, which has a total of 1,070 users[^2].
+* 125 topics[^3] were created for a total of 450 messages[^4].
 
 ## Contribution Statistics
 
 The statistics below only track activity on our primary GitHub repository, which includes code, design, and translation contributions. Our documentation is available in a separate repository.
 
-As of July 16, 2026, over the last 12 months we had:
-* 16 active GitHub contributors;
-* 106 issues [created](https://github.com/OpenRefine/OpenRefine/issues?q=is%3Aissue+created%3A2025-07-16..2026-07-16) and 86 [closed](https://github.com/OpenRefine/OpenRefine/issues?q=is%3Aissue+closed%3A2025-07-16..2026-07-16);
-* [77 PRs merged](https://github.com/OpenRefine/OpenRefine/pulls?q=is%3Amerged+created%3A2025-07-16..2026-07-16+-author%3Aapp%2Fdependabot) (excluding those created by dependabot)
+As of December 18, 2026, over the last 12 months we had:
+* 32 contributors with merged pull requests (excluding bots);
+* 99 issues [created](https://github.com/OpenRefine/OpenRefine/issues?q=is%3Aissue+created%3A2025-12-18..2026-12-18) and 91 [closed](https://github.com/OpenRefine/OpenRefine/issues?q=is%3Aissue+closed%3A2025-12-18..2026-12-18);
+* [112 PRs merged](https://github.com/OpenRefine/OpenRefine/pulls?q=is%3Amerged+created%3A2025-12-18..2026-12-18+-author%3Aapp%2Fdependabot) (excluding those created by dependabot)
 
 The following graphic represents the average number of active contributors to the main repository each year[^5]. You can also review the [Github pulse](https://github.com/OpenRefine/OpenRefine/pulse) and [Github traffic](https://github.com/OpenRefine/OpenRefine/graphs/traffic) pages for real time insights on the activities on our main repository.
 
@@ -74,11 +74,11 @@ The following graphic represents the average number of active contributors to th
 xychart-beta 
     x-axis   [10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26*]
     y-axis "Average number of GitHub contributors per month" 0 --> 22
-    line [3,2,2,2,3,3,1,6,12,7,18,15,15,10,10,10,7]
+    line [3,2,2,3,2,4,1,5,10,7,15,13,13,8,8,8,4]
 ```
-(*) 2026 data are up to July 16, 2026.
-[^1]: From [this page](https://forum.openrefine.org/admin/reports/new_contributors?end_date=2026-07-16&mode=table&start_date=2025-07-16) with discourse admin priviledge
+(*) 2026 data are up to December 18, 2026.
+[^1]: From [this page](https://forum.openrefine.org/admin/reports/new_contributors?start_date=2025-12-18&end_date=2026-12-18&mode=table) with Discourse admin privilege
 [^2]: See the count of users on [this page](https://forum.openrefine.org/u?order=likes_received&period=all)
-[^3]: From [this page](https://forum.openrefine.org/admin/reports/topics?start_date=2025-07-16&end_date=2026-07-16&mode=table) with discourse admin priviledge
-[^4]: From [this page](https://forum.openrefine.org/admin/reports/posts?start_date=2025-07-16&end_date=2026-07-16&mode=table) with discourse admin priviledge
-[^5]: We are counting the number of contributor using the following command `git log --all --pretty="%an" | sort | uniq | wc -l`
+[^3]: From [this page](https://forum.openrefine.org/admin/reports/topics?start_date=2025-12-18&end_date=2026-12-18&mode=table) with Discourse admin privilege
+[^4]: From [this page](https://forum.openrefine.org/admin/reports/posts?start_date=2025-12-18&end_date=2026-12-18&mode=table) with Discourse admin privilege
+[^5]: For each month, we count the distinct commit authors with `git log --all --pretty="%an" --after=<month start> --before=<next month start> | grep -viE 'bot\]|weblate|copilot' | sort | uniq | wc -l`, excluding bots (Dependabot, Copilot, Weblate). We then compute a three-month trailing rolling average and average it over each year.
