@@ -638,18 +638,42 @@ Returns a boolean indicating whether o has a member field called [name](expressi
 
 Returns the first non-null from a series of objects. For example, `coalesce(value, "")` would return an empty string “” if `value` was null, but otherwise return `value`.
 
-###### cross(cell, s projectName (optional), s columnName (optional)) {#cross}
+###### cross(value or cell, s projectName (optional), s columnName (optional)) {#cross}
 
-Returns an array of zero or more rows in the project projectName for which the cells in their column columnName have the same content as the cell in your chosen column. For example, if two projects contained matching names, and you wanted to pull addresses for people by their names from a project called “People” you would apply the following expression to your column of names:
+Returns an array of rows in `projectName` whose value in `columnName` matches the lookup value. If you pass `cell` as the first argument, `cross()` uses `cell.value`. If there are no matches, it returns an empty array.
+
+Suppose a separate project named `People` has these rows:
+
+| Name | Address |
+| --- | --- |
+| Ada | 12 Oak Street |
+| Lin | 4 Elm Street |
+| Ada | 8 Pine Street |
+
+Apply this expression to a column of names to look up an address in `People`:
 
 ```grel
-cell.cross("People","Name")[0].cells["Address"].value
+cell.cross("People", "Name")[0].cells["Address"].value
 ```
 
-This would match your current column to the “Name” column in “People” and, using those matches, pull the respective “Address” value into your current project.
+For `Ada`, this returns `12 Oak Street`. The `[0]` selects only the first matching row. If you need the addresses from all matching rows, collect their values and join them:
 
-You may need to do some data preparation with cross(), such as using trim() on your key columns or deduplicating values.
+```grel
+cell.cross("People", "Name").cells["Address"].value.join("; ")
+```
 
-The first argument will be interpreted as `cell.value` if set to `cell`. If you omit projectName and columnName, they will default to the current project and index column (number 0).
+For `Ada`, this returns `12 Oak Street; 8 Pine Street`. Before choosing a row with `[0]`, check the number of matches with `length(cell.cross("People", "Name"))` if some names might not be present.
 
-Recipes and more examples for using cross() can be found [on our wiki](https://github.com/OpenRefine/OpenRefine/wiki/Recipes#combining-datasets).
+To look up matches in the **current project**, pass an empty string instead of the project name. For example, apply this to the `Name` column of `People` itself:
+
+```grel
+cell.cross("", "Name").cells["Address"].value.join("; ")
+```
+
+This includes the current row if it matches. If you omit the column name or pass an empty string, `cross()` looks up a zero-based **row index**, not the first column. For example, when working in `People`, this returns the address from its first row:
+
+```grel
+cross(0)[0].cells["Address"].value
+```
+
+You may need to trim or deduplicate lookup keys before using `cross()`. See [more recipes on the wiki](https://github.com/OpenRefine/OpenRefine/wiki/Recipes#combining-datasets).
