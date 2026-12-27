@@ -556,7 +556,7 @@ OpenRefine supports the following values for timeUnit:
 | hours, hour, h | Hour | Number | value.datePart("hours") → 5 |
 | minutes, minute, min | Minute | Number | value.datePart("minutes") → 30 |
 | seconds, sec, s | Seconds | Number | value.datePart("seconds") → 04 |
-| milliseconds, ms, S | Millseconds | Number | value.datePart("milliseconds") → 789 |
+| milliseconds, ms, S | Millseconds | Number | value.datePart("milliseconds") → 0 |
 | nanos, nano, n | Nanoseconds | Number | value.datePart("n") → 789000 |
 | time | Milliseconds between input and the [Unix Epoch](https://en.wikipedia.org/wiki/Unix_time) | Number | value.datePart("time") → 1394775004000 |
 
