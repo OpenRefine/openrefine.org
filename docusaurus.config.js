@@ -1,3 +1,5 @@
+const editUrl = 'https://github.com/OpenRefine/openrefine.org/edit/master';
+
 export default async function createConfigAsync() {
 
 return {
@@ -209,13 +211,15 @@ return {
           ignorePatterns: ['/tags/**'],
           filename: 'sitemap.xml',
         },
+        pages: {
+          editUrl,
+        },
         docs: {
           // Docs folder path relative to website dir. Equivalent to `customDocsPath`.
           // path: 'docs',
           // Sidebars file relative to website dir.
           sidebarPath: require.resolve('./sidebars.js'),
-          // Equivalent to `editUrl` but should point to `website` dir instead of `website/docs`.
-          editUrl: 'https://github.com/OpenRefine/openrefine.github.com/edit/master',
+          editUrl,
           // Equivalent to `docsUrl`.
           routeBasePath: '/docs/',
           // Remark and Rehype plugins passed to MDX. Replaces `markdownOptions` and `markdownPlugins`.
