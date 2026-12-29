@@ -60,7 +60,7 @@ You may wish to add separators or spaces, or modify your input during this opera
 
 ## Add column by fetching URLs {#add-column-by-fetching-urls}
 
-Through the <span class="menuItems">Add column by fetching URLs</span> function, OpenRefine supports the ability to fetch HTML or data from web pages or services. In this operation you will be building URL strings based on your column of data, by using `value` to insert a relevant substring. Your chosen column needs to contains parts of paths to valid HTML pages or files online.
+Through the <span class="menuItems">Add column by fetching URLs</span> function, OpenRefine supports the ability to fetch HTML or data from web pages or services. In this operation you will be building URL strings based on your column of data, by using `value` to insert a relevant substring. The cells in the chosen column can contain parts of a URL, such as a path or a search term.
 
 If you have a column of URLs and want to fetch the information that they point to, you can simply run the expression as `value`. If your column has, for example, unique identifiers for Wikidata entities (numerical values starting with Q), you can download the JSON-formatted metadata about each entity with
 
@@ -69,6 +69,16 @@ If you have a column of URLs and want to fetch the information that they point t
 ```
 
 or whatever metadata format you prefer. Information about the format options in Wikidata can be found [here](https://www.wikidata.org/wiki/Wikidata:Data_access). The service you are fetching data from may have similar documentation on its provided options.
+
+If a cell supplies a query parameter, encode just the value. Otherwise, an ampersand in the cell can start a new parameter. For example, try a column containing `lending & borrowing` and `staking & rewards` with the `site.search` operation in [Bitpont’s API reference](https://www.bitpont.com/developers/api-reference/). In OpenRefine 3.9 or later, use:
+
+```grel
+"https://www.bitpont.com/api/v1/read/site.search?q=" + escape(value, "urlform") + "&limit=1"
+```
+
+The ampersand in the cell becomes `%26`. The ampersand before `limit` still separates the two parameters.
+
+To check what the service received, select [Add column based on this column](#add-column-based-on-this-column) on the column of responses and enter `value.parseJson().data.query`. The new column should match the original search terms.
 
 ![A screenshot of the settings window for fetching URLs.](/img/fetchingURLs.png)
 
