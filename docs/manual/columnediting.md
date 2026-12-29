@@ -32,7 +32,17 @@ The joined data will appear in the column you originally selected, or you can cr
 
 ## Add column based on this column {#add-column-based-on-this-column}
 
-Selecting <span class="menuItems">Edit column</span> → <span class="menuItems">Add column based on this column...</span> will open up an [expressions](expressions) window where you can transform the data from this column (using `value`), or write a more complex expression that takes information from any number of columns or from external sources.
+Select <span class="menuItems">Edit column</span> → <span class="menuItems">Add column based on this column...</span>.
+
+If filters or facets hide rows or records, OpenRefine first asks which ones should get values in the new column.
+
+- **Keep filters and continue** fills the new column only for matching rows or records. When you clear the filters, the other cells in the new column will be blank.
+- **Reset all filters and continue** clears the filters before you preview the expression, so you can add values to all rows or records.
+- **Cancel** leaves the filters in place without adding a column.
+
+Select **Remember my choice for this project in this browser** to skip this question next time. To see the question again, click **Ask me next time** in the expression editor.
+
+In the [expressions](expressions) window, you can transform the data from this column (using `value`), or write a more complex expression that takes information from any number of columns or from external sources.
 
 Expressions used in this operation will rely on your knowledge of variables. You can learn more in the [Expressions section on variables](expressions#variables).
 
