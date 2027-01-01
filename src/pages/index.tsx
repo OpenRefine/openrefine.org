@@ -61,7 +61,7 @@ export default function Home(): JSX.Element {
   } = useDocusaurusContext();
   const {description} = customFields as {description: string};
   return (
-    <Layout description={description}>
+    <Layout title={tagline} description={description}>
       <main>
         <HeaderSection />
       </main>
